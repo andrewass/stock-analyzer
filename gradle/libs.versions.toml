@@ -7,7 +7,7 @@ kodein = "7.33.0"
 ehcache = "3.12.0"
 jedis = "7.5.3"
 mockk = "1.14.13"
-jib="3.5.4"
+jib="3.5.5"
 ktlint="13.1.0"
 
 
